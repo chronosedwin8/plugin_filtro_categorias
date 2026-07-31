@@ -1,0 +1,90 @@
+/**
+ * WC Filtro de Categorías - estilos del administrador.
+ */
+
+.wcfc-panel {
+	margin-top: 10px;
+	padding: 4px 20px 14px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	max-width: 780px;
+}
+
+.wcfc-bulk-actions .button {
+	margin-right: 6px;
+}
+
+.wcfc-category-list {
+	margin: 12px 0 8px;
+	padding: 0;
+	list-style: none;
+	max-width: 640px;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	max-height: 460px;
+	overflow-y: auto;
+}
+
+.wcfc-category-item {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+	padding: 8px 12px;
+	background: #fff;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.wcfc-category-item:last-child {
+	border-bottom: none;
+}
+
+.wcfc-category-item:hover {
+	background: #f6f7f7;
+}
+
+.wcfc-handle {
+	cursor: move;
+	color: #a7aaad;
+	line-height: 1;
+}
+
+.wcfc-handle:hover {
+	color: #2271b1;
+}
+
+.wcfc-category-label {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	flex: 1;
+	cursor: pointer;
+}
+
+.wcfc-category-name {
+	font-weight: 600;
+}
+
+.wcfc-category-parent {
+	font-size: 12px;
+	color: #646970;
+	font-style: italic;
+}
+
+.wcfc-category-count {
+	margin-left: auto;
+	font-size: 12px;
+	color: #646970;
+	white-space: nowrap;
+}
+
+.wcfc-category-placeholder {
+	height: 40px;
+	background: #f0f6fc;
+	border: 1px dashed #2271b1;
+}
+
+.wcfc-category-item.ui-sortable-helper {
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
